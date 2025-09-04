@@ -1,1 +1,48 @@
 /* Your CSS here. */
+
+body {
+  margin: 0;
+  text-align: center;
+  background: lightgray;
+  padding: 30px;
+}
+
+.profile {
+  width: 150px;
+  height: 150px;
+  border-radius: 10%;
+  border: 2px solid white;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin: 10px 0;
+}
+
+.contact {
+  margin: 15px 0;
+}
+
+.contact p {
+  margin: 15px 0;
+}
+
+.contact a {
+  color: #2563eb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+.bio {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
